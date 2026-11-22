@@ -5,7 +5,42 @@
     <link>https://megawattweekly.com</link>
     <description>Latest stories from Metawatt Weekly</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Nov 2026 16:29:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 16:30:59 GMT</lastBuildDate>
+    <item>
+      <title>Dell and Microsoft move Nvidia B300 inference on-prem as sovereignty drives buyers</title>
+      <link>https://www.techtarget.com/news/dell-microsoft-target-enterprise-ai-inference-with-nvidia-hgx-b300/875421/</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-1</guid>
+      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
+      <description>Dell Technologies and Microsoft are bringing Nvidia HGX B300 accelerated computing into Azure Local, so enterprises can run inference close to sensitive data instead of in public cloud. Microsoft made Foundry Local generally available on Azure Local at Ignite on Nov. 17 and named Dell, HPE and Lenovo as validated hardware partners. IDC found that 85% of enterprises need both on-prem and cloud for AI, with sovereignty and latency each cited by 51% of respondents, and IDC expects sovereign private cloud to be among the fastest-growing private cloud segments through 2028. That is the demand Ocean Falls&apos; on-prem MicroNode serves for B.C. organizations that must keep data in-province.</description>
+    </item>
+    <item>
+      <title>Alberta proposes 600-metre setbacks for big data centres, with brownfield sites exempt</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/alberta-proposed-restrictions-data-centres-9.7427099</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-2</guid>
+      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
+      <description>Alberta tabled Bill 42 in response to community concern about data centres. It would keep facilities drawing 10 MW or more at least 600 metres from homes and off top-quality and irrigated farmland, require near-zero cooling water and waste-heat recovery, and make operators pay for their own power infrastructure. The province estimates about 30 per cent of current proposals would be affected, with more than 25,000 MW of connection requests already filed with AESO against a provincial peak demand of 12,800 MW. Brownfield sites and industrial zones may be exempt, which favours small, reused-site builds like Ocean Falls&apos;.</description>
+    </item>
+    <item>
+      <title>Hyperscale campuses are worth up to $45B, but insurers top out at $5–10B</title>
+      <link>https://www.insurancebusinessmag.com/us/news/technology/data-center-values-outstrip-insurance-capacity-as-ai-buildout-accelerates-597876.aspx</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-3</guid>
+      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
+      <description>LGT Capital Partners&apos; paper &apos;Too Big to Insure?&apos; finds hyperscale data centres reaching $30–45 billion or more in insurable value, against a single-risk property market limit of about $5–10 billion. One-third to half of data-centre value may be uninsured and carried on developers&apos; balance sheets, and lenders are starting to treat this as a financing constraint. Marsh&apos;s $10B Stratus exchange, Aon&apos;s $5B DCLP and insurance-linked securities are the market&apos;s current responses. Small distributed sites avoid this accumulation problem, and they suit a captive structure like the one Ocean Falls offers.</description>
+    </item>
+    <item>
+      <title>Vancouver council votes unanimously for third-party impact checks on AI data centres</title>
+      <link>https://www.sitkamedia.ca/watch-vancouver-city-council-votes-unanimously-to-address-the-risks-of-ai-data-centres/</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-4</guid>
+      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
+      <description>Vancouver council unanimously backed Coun. Lucy Maloney&apos;s motion to &apos;address the risks&apos; of AI data centres and other digital infrastructure. Staff will develop a Bulk Data Storage Public Impact Requirement that makes applicants commission third-party assessments of water, emissions, air, noise, heat and employment impacts before rezoning or permits, and an amendment from Coun. Solomon Yi-Kieran asks for a separate definition of AI data centres. The vote follows Telus&apos;s withdrawal from two Westbank data-centre projects in the city. Small-footprint, brownfield and on-prem deployments are the lower-friction path for local compute.</description>
+    </item>
+    <item>
+      <title>B.C. has 800 MW of data-centre asks, a 400 MW target, and no decision yet</title>
+      <link>https://thinkpol.ca/2026/11/17/telus-quits-vancouver-ai-data-centres-as-b-c-holds-off-on-deciding-who-gets-the-power/</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-5</guid>
+      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
+      <description>BC Hydro has still not said which AI and data-centre projects will get power under Bill 31&apos;s competitive process. Its 2026 Call for Demand drew 15 applications representing close to 800 MW, roughly double the 400 MW two-year target, and notifications have been pushed past the provincial government transition. Telus, which had cited 85 MW secured from BC Hydro for its B.C. cluster, has meanwhile dropped two Vancouver projects with Westbank to focus on Kamloops. Sub-10 MW brownfield compute stays out of the competitive call and can connect through the ordinary process.</description>
+    </item>
     <item>
       <title>Ontario Is Writing Data Centre Grid Rules Into Its Market Rules, for Every Load Above 10 MW</title>
       <link>https://research.missioncriticalengineers.com/article-ieso</link>
@@ -109,35 +144,5 @@
       <guid isPermaLink="false">https://kevingkday.github.io/MegawattWeekly#84-20260816120000</guid>
       <pubDate>Sun, 16 Aug 2026 12:00:00 GMT</pubDate>
       <description>The Federal Energy Regulatory Commission (FERC) has approved a landmark co-location agreement between Constellation Energy and Microsoft to supply 835 megawatts of clean energy directly from the restarted Three Mile Island Unit 1 reactor. This contract represents the first dedicated behind-the-meter nuclear project specifically built to power an adjacent AI data center campus. The decision sets a major legal precedent, overriding utility protests regarding transmission tariff exemptions and paving the way for other hyperscalers to pursue similar dedicated nuclear deals across the US.</description></item>
-    <item>
-      <title>Hyperscalers Turn to On-Site Natural Gas Microturbines to Bypass Grid Constraints</title>
-      <link>https://kevingkday.github.io/MegawattWeekly</link>
-      <guid isPermaLink="false">https://kevingkday.github.io/MegawattWeekly#83-20260815120000</guid>
-      <pubDate>Sat, 15 Aug 2026 12:00:00 GMT</pubDate>
-      <description>To meet the immediate energy needs of modern Blackwell and Rubin AI clusters, major tech companies are bypassing utility grid connections by deploying on-site natural gas microturbines. Companies like Google and AWS are partnering with energy developers to build private 100-megawatt gas generation systems directly adjacent to their data center campuses, utilizing localized pipelines. While this strategy offers rapid deployment, it draws criticism from environmental groups and complicates corporate carbon-neutrality pledges, highlighting the tension between rapid AI scaling and green energy goals.</description></item>
-    <item>
-      <title>Dominion Energy Warns AI Power Demand Will Require Two New Gas Plants in Virginia</title>
-      <link>https://kevingkday.github.io/MegawattWeekly</link>
-      <guid isPermaLink="false">https://kevingkday.github.io/MegawattWeekly#82-20260814120000</guid>
-      <pubDate>Fri, 14 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Dominion Energy has updated its long-term integrated resource plan, stating that the exponential rise in AI data center demand will necessitate the construction of two new natural gas-fired peaking plants in Virginia by 2029. The utility noted that while solar and battery storage capacity is expanding, fossil-fuel-powered generation remains essential to guarantee the 99.999% uptime required by hyperscale computing facilities. Regulatory bodies are reviewing the proposal amid intense debate over the state's transition to clean energy.</description></item>
-    <item>
-      <title>NextEra Energy Explores SMR Deployment for Off-Grid AI Clusters</title>
-      <link>https://kevingkday.github.io/MegawattWeekly</link>
-      <guid isPermaLink="false">https://kevingkday.github.io/MegawattWeekly#81-20260813120000</guid>
-      <pubDate>Thu, 13 Aug 2026 12:00:00 GMT</pubDate>
-      <description>NextEra Energy announced a feasibility study to deploy Small Modular Reactors (SMRs) directly at new off-grid data center sites. Unlike traditional gigawatt-scale reactors, these SMRs (typically 50-300 megawatts) can be factory-fabricated and assembled on-site, offering a scalable and clean power source for deep learning clusters. Although commercial deployment is not expected before 2031 due to licensing and fuel supply bottlenecks, developers see SMRs as the long-term solution to the AI power crisis.</description></item>
-    <item>
-      <title>FERC Rejects Talen Energy's Susquehanna Co-Location Expansion Request</title>
-      <link>https://kevingkday.github.io/MegawattWeekly</link>
-      <guid isPermaLink="false">https://kevingkday.github.io/MegawattWeekly#80-20260812120000</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>In a setback for behind-the-meter nuclear projects, FERC rejected Talen Energy’s request to increase co-located power capacity at its Susquehanna nuclear plant for an adjacent Amazon Web Services data center. The commission ruled that shifting more capacity from the public grid to a private customer could raise electricity rates for residential consumers and compromise regional grid reliability. The ruling underscores the regulatory hurdles tech companies face when trying to monopolize existing clean energy resources for AI workloads.</description></item>
-    <item>
-      <title>PJM Capacity Auction Prices Skyrocket 800% on Data Center Demand Spikes</title>
-      <link>https://kevingkday.github.io/MegawattWeekly</link>
-      <guid isPermaLink="false">https://kevingkday.github.io/MegawattWeekly#79-20260811120000</guid>
-      <pubDate>Tue, 11 Aug 2026 12:00:00 GMT</pubDate>
-      <description>The latest PJM capacity auction recorded clearing prices that are 800% higher than the previous year, jumping from $28.92 to $269.92 per megawatt-day. Analysts attribute the surge to a combination of power plant retirements and massive projected demand increases from AI data centers across the Mid-Atlantic. The price spike will significantly increase operating costs for industrial users and utility rates for residential consumers, triggering calls for federal intervention and faster interconnection approvals.</description></item>
   </channel>
 </rss>
