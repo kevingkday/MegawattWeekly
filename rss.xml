@@ -5,146 +5,146 @@
     <link>https://megawattweekly.com</link>
     <description>Latest stories from Metawatt Weekly</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 16:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:27:20 GMT</lastBuildDate>
     <item>
+      <title>No single insurer can cover hyperscale data centre campuses, driving calls for Lloyd&apos;s captives</title>
+      <link>https://www.cityam.com/insure-data-centres-before-their-exxon-valdez-moment/</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261220163005</guid>
+      <pubDate>Fri, 18 Dec 2026 13:31:00 GMT</pubDate>
+      <description>Writing in City A.M. on Dec. 18, former UK minister Steve Baker warned that individual hyperscale campuses now concentrate tens of billions of dollars in single-site capital—citing Meta&apos;s $27 billion Hyperion project and Microsoft&apos;s $364.6 billion in uncommenced leases—leaving no single insurer with the balance sheet to cover them. He urged owners and lenders to limit accumulation exposure and structure captive insurers at Lloyd&apos;s to handle perils like power failure without physical damage, cyber events, and conflict. As hyperscale concentration outgrows traditional insurer balance sheets, Ocean Falls reduces single-site accumulation with distributed sub-10 MW compute backed by a dedicated AI Infrastructure Captive Program.</description>
+    </item>
+    <item>
+      <title>71% of Canadian businesses using AI saw a monthly bill spike over 50%, pushing workloads onto owned servers</title>
+      <link>https://www.digitaljournal.com/article/token-bills-are-pushing-ai-work-onto-servers-companies-own/</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261220163004</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <description>A Float analysis of more than 10,000 Canadian businesses cited by Digital Journal on Dec. 16 found that 71% of companies buying AI had at least one month where their bill jumped more than 50% under token-based pricing. Lenovo Canada leaders John Barkla and Colin McIsaac noted that an owned eight-GPU server running 24/7 pays for itself in about 13 months versus a three-year cloud commitment—and beats renting over five years at 5.3 hours of daily use—though mid-market firms often lack the staff to run on-premise hardware. Volatile cloud token bills are pushing Canadian organizations toward local inference, and Ocean Falls&apos; managed on-premise MicroNodes close the exact operations gap mid-market teams cannot staff themselves.</description>
+    </item>
+    <item>
+      <title>Sherbrooke councillors move to impose a data centre moratorium after backlash to a 96 MW campus</title>
+      <link>https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261220163003</guid>
+      <pubDate>Wed, 16 Dec 2026 08:21:00 GMT</pubDate>
+      <description>Following citizen opposition to Backbone Hosting Solutions&apos; (Keel Infrastructure&apos;s Canadian subsidiary) proposed megaproject, Sherbrooke, Quebec city councillors voted on Dec. 16 to launch a moratorium on new data centre projects while the city rewrites its approval criteria. Three proposals with July power agreements—including Backbone&apos;s site, Hébergement ASCI Canada&apos;s 6 MW project, and a 20 MW CentHill-linked project at a former shoe factory—would be grandfathered, though still bound by strict water, noise, and heat rules under Bylaw 1206. Municipal moratoriums are spreading from Ontario into Quebec as residents push back against hyperscale campuses, showing why sub-10 MW brownfield conversions and quiet on-premise MicroNodes face far less community resistance.</description>
+    </item>
+    <item>
+      <title>Alberta cuts its large data centre threshold from 75 MW to 20 MW after 1,400 MW of sub-75 MW requests pile up</title>
+      <link>https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261220163002</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Effective Dec. 11, 2026, the Alberta Electric System Operator (AESO) lowered its large data centre regulatory threshold from 75 MW to 20 MW after more than 1,400 MW of sub-75 MW applications entered its connection queue—including developers sizing projects at 74.9 MW to avoid regulation. AESO also warned it is evaluating whether to cut the threshold further to 10 MW or impose a capped connection queue for smaller facilities. As provincial grid operators tighten allocation rules down toward 10 MW, Ocean Falls&apos; sub-10 MW brownfield sites and on-premise MicroNodes stay outside the large-load bottleneck.</description>
+    </item>
+    <item>
+      <title>Toronto startup Corsantic launches on-premises micro AI data centres for healthcare and defence</title>
+      <link>https://datacenternews.ca/story/corsantic-launches-on-premises-micro-ai-data-centres</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261220163001</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Toronto-founded startup Corsantic announced on Dec. 7 that it is rolling out compact, on-premises micro AI data centres configured to run open-weight models directly inside customer facilities rather than remote clouds. Co-founders Sparsh Sethi and Moksh Trehan are targeting healthcare, defence technology, and computer vision teams where privacy, data residency, and operational control restrict public-cloud use. Rising Canadian demand for compact, on-premise AI deployments in regulated sectors validates the sovereign-edge shift that Ocean Falls serves with managed MicroNodes and sub-10 MW B.C. brownfield capacity.</description>
+    </item>
+<item>
       <title>Toronto freezes hyperscale data centres for a year but leaves room for smaller sites</title>
       <link>https://www.cbc.ca/news/canada/toronto/toronto-city-council-data-centre-freeze-9.7456684</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261213162500-1</guid>
       <pubDate>Sun, 13 Dec 2026 16:25:00 GMT</pubDate>
       <description>Toronto city council voted 22-2 on Dec. 10 for a one-year interim control bylaw, extendable to two years, that pauses proposed hyperscale data centre developments and expansions of 5,000 square metres or more. Coun. Alejandra Bravo&apos;s motion also directs the city to study noise, water, electricity grid and air-quality impacts, and it follows similar freezes in Mississauga and Oakville. The bylaw still allows smaller-scale data centres and facilities tied to public utility, hospital and post-secondary spaces. The carve-out points to where new AI compute can still be built: smaller sites close to the institutions that use it.</description>
     </item>
-    <item>
+<item>
       <title>Larus and Babcock put $2.5M into their own sovereign AI compute instead of renting cloud</title>
       <link>https://canadiandefencereview.com/larus-and-babcock-invest-2-5m-in-sovereign-ai-compute/</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261213162500-2</guid>
       <pubDate>Sun, 13 Dec 2026 16:25:00 GMT</pubDate>
       <description>Larus Technologies and Babcock Canada announced a joint $2.5-million investment in secure, sovereign compute infrastructure, with all data held in Canada and no dependence on third-party cloud providers. The system will train, fine-tune and run specialized AI models on maintenance, configuration and risk data for the Victoria-class submarine fleet, then extend to other defence, aerospace and industrial assets. Larus CEO George Di Nardo called sustainment data a national asset whose AI should be built and operated in Canada. It is a small, concrete example of sensitive AI workloads moving onto owned, local hardware.</description>
     </item>
-    <item>
+<item>
       <title>Marsh Re says giant data centre campuses are now an accumulation risk, not diversified property</title>
       <link>https://beinsure.com/news/data-center-insured-values-hit-1bn-per-campus/</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261213162500-3</guid>
       <pubDate>Sun, 13 Dec 2026 16:25:00 GMT</pubDate>
       <description>Marsh Re says data centres should no longer be treated as a diversified commercial property segment, as insured values at single large campuses reach $1 billion and global capacity heads past a projected 140 GW by 2030. A single loss could trigger claims across construction, property, casualty and cyber towers held by several insurers and reinsurance treaties at once. Marsh Re recommends consolidating exposures across classes, adding accumulation controls and measuring risk by megawatts, PUE, GPU inventories and cluster density. Concentration is becoming an insurance problem, and smaller distributed sites spread that risk out.</description>
     </item>
-    <item>
+<item>
       <title>One power issue at a Toronto data centre knocked out cell service across two provinces</title>
       <link>https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261213162500-4</guid>
       <pubDate>Sun, 13 Dec 2026 16:25:00 GMT</pubDate>
       <description>A Bell wireless outage on Dec. 8 cut service for customers in Ontario and Manitoba, with Down Detector reports passing 8,000 by noon and Telus, Koodo and Public Mobile users also affected through network sharing. Telus said Bell had advised that the cause was a power issue at its Toronto data centre. Hamilton and Toronto police issued 911 advisories, and Bell said all services were restored shortly before 5 p.m. ET. The episode shows how much now rides on single facilities, and why critical workloads benefit from being spread out.</description>
     </item>
-    <item>
+<item>
       <title>Scotland calls in every large data centre application and expects to &apos;significantly limit&apos; new builds</title>
       <link>https://www.bbc.co.uk/news/articles/ckm2mp4rd49eo</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261213162500-5</guid>
       <pubDate>Sun, 13 Dec 2026 16:25:00 GMT</pubDate>
       <description>Scotland&apos;s Public Finance Minister Hannah Mary Goodlad told Parliament on Dec. 8 that ministers will call in all live planning applications for large data centres, with no decisions expected until a six-month consultation is complete. Under the draft framework, large projects would only be supported if they exclusively use renewable and low-carbon energy, minimise water use, reuse excess heat and deliver strong social and economic benefits, and they would be barred from prime agricultural, greenfield and flood-risk land. At least 18 large hyperscale projects are thought to have been proposed across Scotland, and Goodlad said she expects the measures to significantly limit how many get built. It is another sign that easy approvals for giant campuses are ending.</description>
     </item>
-    <item>
+<item>
       <title>Red Deer County rejects rezoning for a 5 MW data centre after residents push back</title>
       <link>https://www.cbc.ca/news/canada/edmonton/red-deer-county-rejects-data-centre-rezoning-9.7448542</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261206162935-1</guid>
       <pubDate>Sun, 06 Dec 2026 16:32:47 GMT</pubDate>
       <description>Red Deer County council voted 4-3 on Dec. 1 against a plan amendment that would have let Wave Infra rezone 5.59 hectares of farmland near Junction 42 for a proposed $300-million, 5 MW data centre and AI research lab. More than 100 people attended the public hearing, more than 150 written submissions were filed, and the neighbouring Town of Penhold sent a letter in opposition. Residents raised heat, water use, utility bills, noise, emissions, wildlife and farmland loss, and Mayor Brent Ramsay said he could not support moving ahead given the level of opposition. The lesson for small AI compute: siting in existing buildings may matter more than megawatts.</description>
     </item>
-    <item>
+<item>
       <title>B.C.&apos;s 400 MW data-centre power decision is still on hold under the new government</title>
       <link>https://thelogic.co/news/b-c-s-data-centres-are-getting-tangled-up-in-politics-and-protests/</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261206162935-2</guid>
       <pubDate>Sun, 06 Dec 2026 16:32:47 GMT</pubDate>
       <description>BC Hydro received 15 applications for almost 800 MW against a 400 MW, two-year data-centre allocation, and the decision expected by September was delayed past the provincial election; a BC Hydro spokesperson could not say when it will be announced. Premier Lorne Doerkson&apos;s mandate letter directs Energy Minister Larry Neufeld to make B.C. the fastest place in North America to permit a mine and an LNG facility, and it is unclear whether data centres will get more grid access. IREN says it has 180 MW secured as it upgrades its Canal Flats, Mackenzie and Prince George sites for AI, and Westbank says it is still moving ahead in Vancouver. Smaller sites outside the large-load queue are one way to add B.C. inference capacity while the allocation stays frozen.</description>
     </item>
-    <item>
+<item>
       <title>Marsh: Canada&apos;s data-centre risk is in the contracts and the clustering, not the capacity</title>
       <link>https://www.insurancebusinessmag.com/ca/news/construction/data-centres-arent-an-insurance-problem-theyre-a-contract-problem-marsh-execs-say-599654.aspx</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261206162935-3</guid>
       <pubDate>Sun, 06 Dec 2026 16:32:47 GMT</pubDate>
       <description>Marsh&apos;s Joanne Silberberg, U.S. and Canada energy and power infrastructure leader, told Insurance Business the market can cover the hyperscale data centres planned for Canada and has identified at least $10 billion of operational property capacity. She said larger exposures will come as projects aggregate in certain jurisdictions and grow in scale, and that contractual risk allocation is the most critical issue. Falak Kothari of Marsh Risk Canada flagged the construction-to-operations handover as a weak point and said Canadian businesses must now track where data is stored and processed, given laws like the U.S. CLOUD Act. Spreading compute across many smaller sites is one way to keep exposures from stacking up in one place.</description>
     </item>
-    <item>
+<item>
       <title>A Cree entrepreneur pitches a 1 MW &apos;sovereign micro-edge&apos; data centre in a shipping container</title>
       <link>https://www.theregional.com/digital-sovereignty-proposed-waswanipi-data-centre-responds-to-controversy/</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261206162935-4</guid>
       <pubDate>Sun, 06 Dec 2026 16:32:47 GMT</pubDate>
       <description>E-New Data Corp owner Sam Gull is proposing a Cree sovereign micro-edge data centre in Waswanipi, Que., starting as a 40-foot container with 10 to 20 servers that is air-cooled and uses no water. Gull says the goal is Cree data sovereignty, keeping regional data such as mining-safety and health information in the territory instead of sending it to Montreal. With Hydro-Québec considering nearly tripling data-centre electricity rates and only 7% of Quebec data centres operating under 10 MW, he plans to argue at the energy board in December that his 1 MW project should not face the higher rates. The project is still a concept, and community members have raised concerns about land, water and energy use.</description>
     </item>
-    <item>
+<item>
       <title>Ontario will charge every data centre over 1 MW a new $160/MWh rate, retroactively</title>
       <link>https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261206162935-5</guid>
       <pubDate>Sun, 06 Dec 2026 16:32:47 GMT</pubDate>
       <description>Ontario Energy Minister Stephen Lecce said every data centre using more than one megawatt will pay a new $160 per megawatt-hour rate, applied retroactively to existing facilities, with two further surcharges for new generation and transmission still being finalized. The changes are in the Strengthening Sovereignty and Affordability Act, 2026, introduced Nov. 30 alongside an AI industrial strategy that aims to attract more than five large data centres by 2031. The province&apos;s Data Centre Playbook evaluates projects on economic benefit, data control, community benefit and environmental impact, while Oakville and Mississauga have year-long moratoriums on new AI data centres. Pricing load by the grid upgrades it triggers changes the math for where AI inference should run.</description>
     </item>
-    <item>
+<item>
       <title>Ottawa will now cover 80% of AI compute bought from Canadian sovereign providers</title>
       <link>https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261129163043-1</guid>
       <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
       <description>Ottawa has added $700 million to the AI Compute Access Fund, bringing it to $1 billion, and opened its first sector call, for health and life sciences, until Jan. 4, 2027. Firms with fewer than 500 employees can recover up to 80% of compute costs from a sovereign, Canadian-owned provider, compared with 50% for other cloud compute. Minister Evan Solomon also announced $52 million for 45 companies, and ISED says the fund supports Budget 2026&apos;s pledge to bring 500 MW of sovereign AI compute online. Small Canadian-owned inference sites are exactly the kind of capacity this incentive rewards.</description>
     </item>
-    <item>
+<item>
       <title>Swiss Re: bigger data centres will mean bigger, more complicated claims</title>
       <link>https://www.insurancetimes.co.uk/news/data-centre-boom-set-to-drive-bigger-and-more-complicated-claims/1460341.article</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261129163043-2</guid>
       <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
       <description>Swiss Re&apos;s Jason Richards told the reinsurer&apos;s 2027/28 outlook briefing that bigger data centres will produce bigger and more complicated claims. A single site can involve owners, tenants and contractors with separate insurance programs, and losses can cut across construction, marine cargo, property and business interruption. Fire drives the largest claims today, but Richards expects more complex, longer-tail claims as the sector matures. Swiss Re puts cumulative premiums from AI, data-centre and renewables investment at around $200 billion by 2030.</description>
     </item>
-    <item>
+<item>
       <title>Sarnia orders data-centre zoning rules after residents push for a 12-month moratorium</title>
       <link>https://thesarniajournal.ca/news/sarnia-council-agrees-to-study-data-centre-rules-but-stops-short-of-development-moratorium</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261129163043-3</guid>
       <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
       <description>Sarnia City Council voted on November 23 to have staff report on how to build a planning and zoning framework for AI data centres, but it did not adopt the 12-month interim control bylaw sought by Stop Datacentres Sarnia. Residents raised electricity demand, water use, noise, backup generators and infrastructure costs. Coun. Lo-Anne Chan said the aim was to have rules in place before proposals arrive, while other councillors warned a moratorium would signal Sarnia was closed to investment. Smaller, distributed compute sites sidestep many of the impacts driving these local fights.</description>
     </item>
-    <item>
+<item>
       <title>Eleven Alberta data centres ask for exactly 74.9 MW, just under the 75 MW large-load line</title>
       <link>https://www.nationalobserver.com/2026/11/19/investigations/why-are-so-many-data-centres-requesting-exactly-749-megawatts-power</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261129163043-4</guid>
       <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
       <description>Canada&apos;s National Observer found 20 Alberta data-centre grid requests just under the 75 MW large-load threshold, 11 of them for exactly 74.9 MW, together seeking more than 1,200 MW. Ducking under 75 MW lets developers skip Alberta&apos;s bring-your-own-generation rule and its limit on large loads approved in 2027 and 2028, and some sites sit only a few hundred metres apart. AESO says projects get no automatic right to expand, while the Pembina Institute&apos;s Will Noel and University of Calgary economist Blake Shaffer warn the cumulative impact is the same as one large load. Truly small, distributed sites are a different category from split hyperscale projects.</description>
     </item>
-    <item>
+<item>
       <title>Dell and Microsoft move Nvidia B300 inference on-prem as sovereignty drives buyers</title>
       <link>https://www.techtarget.com/news/dell-microsoft-target-enterprise-ai-inference-with-nvidia-hgx-b300/875421/</link>
       <guid isPermaLink="false">https://megawattweekly.com#20261122163059-1</guid>
       <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
       <description>Dell Technologies and Microsoft are bringing Nvidia HGX B300 accelerated computing into Azure Local, so enterprises can run inference close to sensitive data instead of in public cloud. Microsoft made Foundry Local generally available on Azure Local at Ignite on Nov. 17 and named Dell, HPE and Lenovo as validated hardware partners. IDC found that 85% of enterprises need both on-prem and cloud for AI, with sovereignty and latency each cited by 51% of respondents, and IDC expects sovereign private cloud to be among the fastest-growing private cloud segments through 2028. That is the demand Ocean Falls&apos; on-prem MicroNode serves for B.C. organizations that must keep data in-province.</description>
-    </item>
-    <item>
-      <title>Alberta proposes 600-metre setbacks for big data centres, with brownfield sites exempt</title>
-      <link>https://www.cbc.ca/news/canada/edmonton/alberta-proposed-restrictions-data-centres-9.7427099</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-2</guid>
-      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
-      <description>Alberta tabled Bill 42 in response to community concern about data centres. It would keep facilities drawing 10 MW or more at least 600 metres from homes and off top-quality and irrigated farmland, require near-zero cooling water and waste-heat recovery, and make operators pay for their own power infrastructure. The province estimates about 30 per cent of current proposals would be affected, with more than 25,000 MW of connection requests already filed with AESO against a provincial peak demand of 12,800 MW. Brownfield sites and industrial zones may be exempt, which favours small, reused-site builds like Ocean Falls&apos;.</description>
-    </item>
-    <item>
-      <title>Hyperscale campuses are worth up to $45B, but insurers top out at $5–10B</title>
-      <link>https://www.insurancebusinessmag.com/us/news/technology/data-center-values-outstrip-insurance-capacity-as-ai-buildout-accelerates-597876.aspx</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-3</guid>
-      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
-      <description>LGT Capital Partners&apos; paper &apos;Too Big to Insure?&apos; finds hyperscale data centres reaching $30–45 billion or more in insurable value, against a single-risk property market limit of about $5–10 billion. One-third to half of data-centre value may be uninsured and carried on developers&apos; balance sheets, and lenders are starting to treat this as a financing constraint. Marsh&apos;s $10B Stratus exchange, Aon&apos;s $5B DCLP and insurance-linked securities are the market&apos;s current responses. Small distributed sites avoid this accumulation problem, and they suit a captive structure like the one Ocean Falls offers.</description>
-    </item>
-    <item>
-      <title>Vancouver council votes unanimously for third-party impact checks on AI data centres</title>
-      <link>https://www.sitkamedia.ca/watch-vancouver-city-council-votes-unanimously-to-address-the-risks-of-ai-data-centres/</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-4</guid>
-      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
-      <description>Vancouver council unanimously backed Coun. Lucy Maloney&apos;s motion to &apos;address the risks&apos; of AI data centres and other digital infrastructure. Staff will develop a Bulk Data Storage Public Impact Requirement that makes applicants commission third-party assessments of water, emissions, air, noise, heat and employment impacts before rezoning or permits, and an amendment from Coun. Solomon Yi-Kieran asks for a separate definition of AI data centres. The vote follows Telus&apos;s withdrawal from two Westbank data-centre projects in the city. Small-footprint, brownfield and on-prem deployments are the lower-friction path for local compute.</description>
-    </item>
-    <item>
-      <title>B.C. has 800 MW of data-centre asks, a 400 MW target, and no decision yet</title>
-      <link>https://thinkpol.ca/2026/11/17/telus-quits-vancouver-ai-data-centres-as-b-c-holds-off-on-deciding-who-gets-the-power/</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-5</guid>
-      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
-      <description>BC Hydro has still not said which AI and data-centre projects will get power under Bill 31&apos;s competitive process. Its 2026 Call for Demand drew 15 applications representing close to 800 MW, roughly double the 400 MW two-year target, and notifications have been pushed past the provincial government transition. Telus, which had cited 85 MW secured from BC Hydro for its B.C. cluster, has meanwhile dropped two Vancouver projects with Westbank to focus on Kamloops. Sub-10 MW brownfield compute stays out of the competitive call and can connect through the ordinary process.</description>
-    </item>
-    <item>
-      <title>Ontario Is Writing Data Centre Grid Rules Into Its Market Rules, for Every Load Above 10 MW</title>
-      <link>https://research.missioncriticalengineers.com/article-ieso</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261115162917-1</guid>
-      <pubDate>Sun, 15 Nov 2026 16:29:17 GMT</pubDate>
-      <description>Ontario’s Independent Electricity System Operator (IESO) is preparing to write its technical requirements for large computational loads into the province’s Market Rules. Version 3.0 of the requirements landed September 3, the IESO posted its response to feedback on November 2, and the proposed Market Rule amendments go to a webinar on November 19, with the rule change targeted for Q2 2027. The requirements cover connection, reactive power, oscillation, ramp rates and ride-through, and apply to every transmission-connected computational load and to distribution-connected loads above 10 MW. Sites below that 10 MW line, like Ocean Falls’ brownfield builds, stay outside the heaviest new obligations.</description>
     </item>
   </channel>
 </rss>
