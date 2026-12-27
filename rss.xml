@@ -5,7 +5,36 @@
     <link>https://megawattweekly.com</link>
     <description>Latest stories from Metawatt Weekly</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:27:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:33:48 GMT</lastBuildDate>
+    <item>
+      <title>Seven Ontario moratoriums later, local data centre pauses are testing the province&apos;s AI push</title>
+      <link>https://www.cbc.ca/news/canada/toronto/local-moratoriums-testing-data-centre-push-9.7475026</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261227163501</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The Canadian Press reported on Dec. 26, 2026 that seven local moratoriums have now passed in Ontario, culminating in Toronto&apos;s vote earlier this month to pause new large data centres. About seven in 10 Ontarians polled by the Angus Reid Institute want governments to limit data centre construction. Mississauga is set to defend its one-year moratorium, which sets a 10-megawatt limit on new builds, against challenges before the Ontario Land Tribunal, with a first hearing set for next month. As towns freeze large campuses, smaller sub-10 MW sites are the openings left for local AI inference.</description>
+    </item>
+    <item>
+      <title>GoodVision AI plans modular inference factories at sites that already have power connections</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/25/3427370/0/en/goodvision-ai-plans-a-network-of-modular-ai-factories-at-sites-with-existing-power-connections.html</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261227163502</guid>
+      <pubDate>Fri, 25 Dec 2026 04:58:00 GMT</pubDate>
+      <description>On Dec. 24, 2026, GoodVision AI (NASDAQ: GVAI) said it plans to work with local infrastructure operators to build a distributed network of Modular AI Factories at sites that already have power connections. Each prefabricated module combines GPU clusters with the equipment needed to supply and distribute power and cool the servers, and the company plans to add modules in stages as local power supplies and customer demand allow. GoodVision aims to bring some AI inference capacity closer to customers, with a nearby facility able to handle time-sensitive requests. Building modular inference where power is already connected avoids waiting on new large-load grid allocations.</description>
+    </item>
+    <item>
+      <title>AutoInference launches TokCAN so customers can run frontier AI on GPUs located in Canada</title>
+      <link>https://thenextweb.com/news/autoinference-tokcan-sovereign-canadian-token-factory</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261227163503</guid>
+      <pubDate>Tue, 22 Dec 2026 13:00:00 GMT</pubDate>
+      <description>On Dec. 22, 2026, Toronto startup AutoInference launched TokCAN, a sovereign Canadian token factory that gives businesses, researchers and public institutions API access to frontier-class open-source models. A Canadian company serves them on GPUs located entirely in Canada. AutoInference says prompts and outputs are not stored once a request completes and are never used to train models. Demand for inference that stays in Canada is part of the shift toward local and sovereign AI compute.</description>
+    </item>
+    <item>
+      <title>AXA XL says data centres create a &quot;poly-exposure&quot; that piles up risk across sites and insurance lines</title>
+      <link>https://www.qorusglobal.com/content/31909-data-center-risks-understanding-poly-exposure</link>
+      <guid isPermaLink="false">https://megawattweekly.com#20261227163504</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>On Dec. 21, 2026, AXA XL Global Chief Underwriting Officer Jeanmarie Giordano wrote that a data centre is not simply a property, construction, cyber or energy risk, but can be all of these at once. She said their scale, cost and complexity bring together risks that have traditionally been considered separately. Those sites can create significant concentrations of value and accumulation of risk across individual sites, geographies and product lines. Spreading inference across smaller sites reduces the single-site accumulation that large campuses concentrate.</description>
+    </item>
+
     <item>
       <title>No single insurer can cover hyperscale data centre campuses, driving calls for Lloyd&apos;s captives</title>
       <link>https://www.cityam.com/insure-data-centres-before-their-exxon-valdez-moment/</link>
@@ -117,34 +146,6 @@
       <guid isPermaLink="false">https://megawattweekly.com#20261129163043-1</guid>
       <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
       <description>Ottawa has added $700 million to the AI Compute Access Fund, bringing it to $1 billion, and opened its first sector call, for health and life sciences, until Jan. 4, 2027. Firms with fewer than 500 employees can recover up to 80% of compute costs from a sovereign, Canadian-owned provider, compared with 50% for other cloud compute. Minister Evan Solomon also announced $52 million for 45 companies, and ISED says the fund supports Budget 2026&apos;s pledge to bring 500 MW of sovereign AI compute online. Small Canadian-owned inference sites are exactly the kind of capacity this incentive rewards.</description>
-    </item>
-<item>
-      <title>Swiss Re: bigger data centres will mean bigger, more complicated claims</title>
-      <link>https://www.insurancetimes.co.uk/news/data-centre-boom-set-to-drive-bigger-and-more-complicated-claims/1460341.article</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261129163043-2</guid>
-      <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
-      <description>Swiss Re&apos;s Jason Richards told the reinsurer&apos;s 2027/28 outlook briefing that bigger data centres will produce bigger and more complicated claims. A single site can involve owners, tenants and contractors with separate insurance programs, and losses can cut across construction, marine cargo, property and business interruption. Fire drives the largest claims today, but Richards expects more complex, longer-tail claims as the sector matures. Swiss Re puts cumulative premiums from AI, data-centre and renewables investment at around $200 billion by 2030.</description>
-    </item>
-<item>
-      <title>Sarnia orders data-centre zoning rules after residents push for a 12-month moratorium</title>
-      <link>https://thesarniajournal.ca/news/sarnia-council-agrees-to-study-data-centre-rules-but-stops-short-of-development-moratorium</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261129163043-3</guid>
-      <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
-      <description>Sarnia City Council voted on November 23 to have staff report on how to build a planning and zoning framework for AI data centres, but it did not adopt the 12-month interim control bylaw sought by Stop Datacentres Sarnia. Residents raised electricity demand, water use, noise, backup generators and infrastructure costs. Coun. Lo-Anne Chan said the aim was to have rules in place before proposals arrive, while other councillors warned a moratorium would signal Sarnia was closed to investment. Smaller, distributed compute sites sidestep many of the impacts driving these local fights.</description>
-    </item>
-<item>
-      <title>Eleven Alberta data centres ask for exactly 74.9 MW, just under the 75 MW large-load line</title>
-      <link>https://www.nationalobserver.com/2026/11/19/investigations/why-are-so-many-data-centres-requesting-exactly-749-megawatts-power</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261129163043-4</guid>
-      <pubDate>Sun, 29 Nov 2026 16:30:43 GMT</pubDate>
-      <description>Canada&apos;s National Observer found 20 Alberta data-centre grid requests just under the 75 MW large-load threshold, 11 of them for exactly 74.9 MW, together seeking more than 1,200 MW. Ducking under 75 MW lets developers skip Alberta&apos;s bring-your-own-generation rule and its limit on large loads approved in 2027 and 2028, and some sites sit only a few hundred metres apart. AESO says projects get no automatic right to expand, while the Pembina Institute&apos;s Will Noel and University of Calgary economist Blake Shaffer warn the cumulative impact is the same as one large load. Truly small, distributed sites are a different category from split hyperscale projects.</description>
-    </item>
-<item>
-      <title>Dell and Microsoft move Nvidia B300 inference on-prem as sovereignty drives buyers</title>
-      <link>https://www.techtarget.com/news/dell-microsoft-target-enterprise-ai-inference-with-nvidia-hgx-b300/875421/</link>
-      <guid isPermaLink="false">https://megawattweekly.com#20261122163059-1</guid>
-      <pubDate>Sun, 22 Nov 2026 16:30:59 GMT</pubDate>
-      <description>Dell Technologies and Microsoft are bringing Nvidia HGX B300 accelerated computing into Azure Local, so enterprises can run inference close to sensitive data instead of in public cloud. Microsoft made Foundry Local generally available on Azure Local at Ignite on Nov. 17 and named Dell, HPE and Lenovo as validated hardware partners. IDC found that 85% of enterprises need both on-prem and cloud for AI, with sovereignty and latency each cited by 51% of respondents, and IDC expects sovereign private cloud to be among the fastest-growing private cloud segments through 2028. That is the demand Ocean Falls&apos; on-prem MicroNode serves for B.C. organizations that must keep data in-province.</description>
     </item>
   </channel>
 </rss>
